@@ -32,7 +32,7 @@ I'm a Computer Information Systems graduate from Okanagan College (April 2026, w
 ### Professional Work — Okanagan College
 *These repos are private. Happy to demo them on a call.*
 
-- **Brightspace Quiz Automator**: Playwright desktop tool that automates quiz and grade book setup during the Moodle → Brightspace migration. I built features including a course-wide option that replaces every mention of Moodle with Brightspace.
+- **Brightspace Quiz Automator**: Playwright desktop toolkit that automated per-course Brightspace setup: course staging, quiz and assignment grade book settings, auto-submit timers, and importing course outlines. I built features including a course-wide Moodle → Brightspace text replacement.
 - **Brightspace Pages Automator**: Automates page management and content migration in Brightspace, including a unit collector that gathers problem pages into one readable page.
 - **H5P Automator**: Moves H5P activities from Moodle into the matching Brightspace modules.
 - **Brightspace Analytics Dashboard**: Built on the D2L API. I built the tab that sorts course sections by age (2020–2026) so staff can spot courses that are no longer used.
