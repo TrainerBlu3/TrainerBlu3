@@ -2,7 +2,7 @@
 
 ## Full-Stack Developer | Brightspace & LMS Automation | CIS Graduate
 
-I'm a Computer Information Systems graduate from Okanagan College (April 2026, with Distinction, 89% average). I helped move the college from Moodle to Brightspace and co-developed the desktop tools that automate the repetitive parts of that migration — 45+ releases so far, packaged and auto-updated across Windows and macOS.
+I'm a Computer Information Systems graduate from Okanagan College (April 2026, with Distinction, 89% average). I helped move the college from Moodle to Brightspace and co-developed the desktop tools that automated the repetitive parts of that migration. We shipped 77 releases, packaged and auto-updated across Windows and macOS, before retiring the tools once the migration was complete.
 
 ---
 
